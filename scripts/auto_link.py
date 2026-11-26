@@ -461,15 +461,25 @@ def link_file(path: Path, registry: dict[str, list[tuple[str, str, str]]]) -> bo
     return changed
 
 
-def main():
+def main(argv: list[str] | None = None):
+    import argparse
+
+    ap = argparse.ArgumentParser(description="Insert people/glossary links.")
+    ap.add_argument("files", nargs="*", type=Path,
+                    help="only link these files (default: every file in _posts/ and people/)")
+    args = ap.parse_args(argv)
+
     registry = build_registries()
     # Quick log of registry sizes
     for lang in (LANG_EN, LANG_CN, LANG_TW):
         print(f"  [{lang}] {len(registry[lang])} terms")
 
     files: list[Path] = []
-    files.extend(sorted(POSTS_DIR.glob("*.md")))
-    files.extend(sorted(PEOPLE_DIR.glob("*.md")))
+    if args.files:
+        files = [f.resolve() for f in args.files]
+    else:
+        files.extend(sorted(POSTS_DIR.glob("*.md")))
+        files.extend(sorted(PEOPLE_DIR.glob("*.md")))
 
     modified = 0
     for f in files:

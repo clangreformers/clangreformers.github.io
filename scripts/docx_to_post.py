@@ -1,12 +1,21 @@
 #!/usr/bin/env python3
-"""Convert a Word .docx article into a simplified-Chinese Jekyll post (-cn.md).
+"""Convert a Word .docx into a simplified-Chinese Jekyll page (-cn.md).
 
-Step 1 of the post pipeline:
+Step 1 of the pipeline:
 
-    docx_to_post.py  →  cn_to_tw.py  →  (translate to English)  →  auto_link.py
+    docx_to_post.py  →  cn_to_tw.py  →  translate_to_en.py  →  auto_link.py
+
+(scripts/issue_to_article.py runs all four from a GitHub issue submission.)
 
 Only the standard library is used (a .docx is a zip of XML), so python-docx is
 not required.
+
+Destinations (--dest)
+- _posts   → _posts/<date>-<slug>-cn.md (layout: post, with date/author/era);
+             images in assets/imgs/<date>-<slug>/
+- people   → people/<slug>-cn.md (layout: page, optional aka:);
+             images in assets/imgs/<slug>/
+- glossary → glossary/<slug>-cn.md (layout: page); images in assets/imgs/<slug>/
 
 What it does
 - Paragraphs become markdown paragraphs; bold runs become **bold**;
@@ -14,14 +23,15 @@ What it does
   （空格抬升，表尊重）).
 - Paragraphs styled as headings (Heading 1..3 / 标题 1..3) become ###-style headings.
 - Tables become markdown pipe tables.
-- Embedded images are copied to assets/imgs/<date>-<slug>/imageN.<ext> and
+- Embedded images are copied to the image directory as imageN.<ext> and
   emitted in the site's flex <div> gallery markup. Consecutive images are
   grouped in one gallery; a short centred paragraph right after an image group
   is used as its caption.
 
 Usage
     python3 scripts/docx_to_post.py SOURCE.docx --slug national_lang_uni_n_dialects \
-        --date 2026-11-25 --title "国语统一与方言" [--author 王昀] [--era 3]
+        --date 2026-11-25 [--title "国语统一与方言"] [--author 王昀] [--era 4]
+    python3 scripts/docx_to_post.py SOURCE.docx --dest people --slug tsuichi --aka 少溪
 
 The script prints the output path; review the generated markdown afterwards
 (titles, captions and the closing date line usually need a human look).
@@ -299,14 +309,28 @@ def copy_images(zf: zipfile.ZipFile, blocks: list[Block], rels: dict[str, str], 
     return srcs
 
 
-def front_matter(title: str, date: str, lang: str, ref: str, author: str, era: str | None) -> str:
+DESTINATIONS = ("_posts", "people", "glossary")
+
+
+def output_paths(dest: str, slug: str, date: str | None) -> tuple[Path, Path]:
+    """Return (the -cn.md path, the image directory) for a destination.
+
+    Posts:  _posts/<date>-<slug>-cn.md, images in assets/imgs/<date>-<slug>/
+    Pages:  people|glossary/<slug>-cn.md, images in assets/imgs/<slug>/
+    """
+    if dest == "_posts":
+        return POSTS_DIR / f"{date}-{slug}-cn.md", IMGS_DIR / f"{date}-{slug}"
+    return ROOT / dest / f"{slug}-cn.md", IMGS_DIR / slug
+
+
+def post_front_matter(title: str, date: str, ref: str, author: str, era: str | None) -> str:
     lines = [
         "---",
         "layout: post",
         f'title: "{title}"',
         f"date: {date} 14:00:00 -0000",
         "categories: history",
-        f"lang: {lang}",
+        "lang: 简体中文",
         f"ref: {ref}",
     ]
     if era:
@@ -315,20 +339,36 @@ def front_matter(title: str, date: str, lang: str, ref: str, author: str, era: s
     return "\n".join(lines)
 
 
-def main() -> int:
+def page_front_matter(title: str, ref: str, aka: str | None) -> str:
+    # People/glossary titles stay unquoted: auto_link.py reads them verbatim.
+    lines = ["---", "layout: page", f"title: {title}"]
+    if aka:
+        lines.append(f"aka: {aka}")
+    lines += [f"ref: {ref}", "lang: 简体中文", "---", ""]
+    return "\n".join(lines)
+
+
+def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("docx", type=Path)
-    ap.add_argument("--slug", required=True, help="post slug, also used as the `ref:` key")
-    ap.add_argument("--date", required=True, help="YYYY-MM-DD")
-    ap.add_argument("--title", help="post title (default: first paragraph of the document)")
-    ap.add_argument("--author", default="王昀")
-    ap.add_argument("--era", help="timeline_era value")
-    ap.add_argument("--force", action="store_true", help="overwrite an existing post")
-    args = ap.parse_args()
+    ap.add_argument("--dest", choices=DESTINATIONS, default="_posts", help="where the page goes")
+    ap.add_argument("--slug", required=True, help="file name stem, also used as the `ref:` key")
+    ap.add_argument("--date", help="YYYY-MM-DD (required for _posts)")
+    ap.add_argument("--title", help="title (default: first paragraph of the document)")
+    ap.add_argument("--author", default="王昀", help="_posts only")
+    ap.add_argument("--era", help="timeline_era value, _posts only")
+    ap.add_argument("--aka", help="people only: other names, e.g. 少溪、善恺")
+    ap.add_argument("--force", action="store_true", help="overwrite an existing page")
+    args = ap.parse_args(argv)
 
-    out_path = POSTS_DIR / f"{args.date}-{args.slug}-cn.md"
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", args.slug):
+        ap.error("--slug may only contain letters, digits, '-' and '_'")
+    if args.dest == "_posts" and not (args.date and re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.date)):
+        ap.error("--date YYYY-MM-DD is required for _posts")
+
+    out_path, asset_dir = output_paths(args.dest, args.slug, args.date)
     if out_path.exists() and not args.force:
-        print(f"{out_path} exists; pass --force to overwrite", file=sys.stderr)
+        print(f"{out_path.relative_to(ROOT)} already exists; pass --force to overwrite", file=sys.stderr)
         return 1
 
     with zipfile.ZipFile(args.docx) as zf:
@@ -341,11 +381,14 @@ def main() -> int:
             blocks.remove(first)
         elif blocks and blocks[0].kind in ("para", "heading") and blocks[0].text.strip("*") == title:
             blocks.pop(0)  # the document repeats the title as its first line
-        asset_dir = IMGS_DIR / f"{args.date}-{args.slug}"
         image_srcs = copy_images(zf, blocks, rels, asset_dir)
 
-    body = f"作者：{args.author}\n\n" + render(blocks, image_srcs)
-    fm = front_matter(title.replace('"', '\\"'), args.date, "简体中文", args.slug, args.author, args.era)
+    body = render(blocks, image_srcs)
+    if args.dest == "_posts":
+        body = f"作者：{args.author}\n\n" + body
+        fm = post_front_matter(title.replace('"', '\\"'), args.date, args.slug, args.author, args.era)
+    else:
+        fm = page_front_matter(title, args.slug, args.aka if args.dest == "people" else None)
     out_path.write_text(fm + "\n" + body, encoding="utf-8")
     print(out_path.relative_to(ROOT))
     print(f"{len(image_srcs)} image(s) → {asset_dir.relative_to(ROOT)}")

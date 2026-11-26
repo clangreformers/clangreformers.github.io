@@ -8,8 +8,9 @@ Step 2 of the post pipeline:
 - Text is converted with OpenCC `s2tw` (Taiwan standard characters). Measured
   against the hand-reviewed -tw posts, s2tw is the closest of s2t/s2tw/s2twp.
 - Chinese curly quotes become Taiwan-style corner brackets: “” → 「」, ‘’ → 『』.
-- Front matter: `lang:` becomes 繁體中文 and the title is converted; other keys
-  (date, ref, timeline_era, …) are kept so the language switcher pairs the posts.
+- Front matter: `lang:` becomes 繁體中文 and title/author/aka are converted; other
+  keys (date, ref, timeline_era, …) are kept so the language switcher pairs the pages.
+  Works for _posts, people/ and glossary/ pages alike.
 - Jekyll link targets `xxx-cn.md` are rewritten to `xxx-tw.md`. Only CJK text is
   touched by OpenCC, so URLs, liquid tags and HTML stay intact.
 - PHRASE_FIXUPS lists s2tw outputs this site writes differently; extend it as
@@ -56,7 +57,7 @@ def convert_front_matter(fm: str) -> str:
     for line in fm.splitlines():
         if line.startswith("lang:"):
             line = "lang: 繁體中文"
-        elif line.startswith(("title:", "author:")):
+        elif line.startswith(("title:", "author:", "aka:")):
             line = convert_text(line)
         lines.append(line)
     return "\n".join(lines)

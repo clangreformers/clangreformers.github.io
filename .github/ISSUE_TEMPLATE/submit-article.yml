@@ -1,0 +1,93 @@
+name: Submit article (.docx)
+description: Convert a Word document into -cn / -tw / English pages. Only processed for the site owner.
+title: "[Article] "
+labels: ["article-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Attach a **.docx** file and fill in where it should go. A workflow converts it to simplified Chinese,
+        traditional Chinese and English, adds people/glossary links, and opens a pull request for review.
+        Submissions from anyone other than the site owner are ignored.
+
+  # The labels below must match FIELDS in scripts/issue_to_article.py.
+  - type: textarea
+    id: docx
+    attributes:
+      label: Word document (.docx)
+      description: Drag and drop exactly one .docx file into this box.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: dest
+    attributes:
+      label: Destination
+      description: "_posts = article; people = person page; glossary = glossary term page"
+      options:
+        - _posts
+        - people
+        - glossary
+    validations:
+      required: true
+
+  - type: input
+    id: slug
+    attributes:
+      label: File name (slug)
+      description: >-
+        Letters, digits, - and _ only, without -cn/-tw/-en.
+        _posts: national_lang_uni_n_dialects → _posts/2026-11-25-national_lang_uni_n_dialects-cn.md / -tw.md / -en.md.
+        people: tsuichi → people/tsuichi-cn.md / -tw.md / tsuichi.md.
+      placeholder: national_lang_uni_n_dialects
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Title (简体中文)
+      description: Optional. Defaults to the first line of the document. For people, use the site format, e.g. 王述达，字善愷
+    validations:
+      required: false
+
+  - type: input
+    id: date
+    attributes:
+      label: Date (posts only)
+      description: YYYY-MM-DD. Optional; defaults to the day the issue is opened.
+      placeholder: "2026-11-25"
+    validations:
+      required: false
+
+  - type: input
+    id: author
+    attributes:
+      label: Author (posts only)
+      value: 王昀
+    validations:
+      required: false
+
+  - type: dropdown
+    id: era
+    attributes:
+      label: Timeline era (posts only)
+      options:
+        - none
+        - 1 切音运动 (十九世纪末)
+        - 2 简字运动 (1900-1912)
+        - 3 注音字母运动时期 (1913-1928)
+        - 4 国语罗马字运动阶段 (1928-1949)
+        - 5 文字改革化阶段 (1949-1960)
+        - 6 1960 -- 至今
+      default: 0
+    validations:
+      required: false
+
+  - type: input
+    id: aka
+    attributes:
+      label: Other names / aka (people only)
+      description: Optional, e.g. 少溪 or 善恺、渭宜. Used to link the person's other names.
+    validations:
+      required: false

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Translate a simplified-Chinese post (-cn.md) into its English twin (-en.md).
+"""Translate a simplified-Chinese page (-cn.md) into its English twin.
 
-Step 3 of the post pipeline:
+Step 3 of the pipeline:
 
     docx_to_post.py  →  cn_to_tw.py  →  translate_to_en.py  →  auto_link.py
 
-The translation itself is done by Claude (Anthropic API). What this script adds
-is consistency with the rest of the site:
+Output name follows the site convention: _posts/x-cn.md → _posts/x-en.md,
+people/x-cn.md → people/x.md, glossary/x-cn.md → glossary/x.md.
+
+The translation itself is done by OpenAI (Chat Completions API). What this
+script adds is consistency with the rest of the site:
 
 - A name glossary (Chinese → English) is built from the people/ and glossary/
   pages, pairing `xxx-cn.md` with `xxx.md` by slug, plus EXTRA_NAMES below. The
@@ -17,8 +20,9 @@ is consistency with the rest of the site:
 - Front matter is rewritten (title translated, lang: English, author in pinyin).
 
 Usage
-    pip install anthropic          # one-time
-    export ANTHROPIC_API_KEY=...
+    pip install openai             # one-time
+    export OPENAI_API_KEY=...
+    export OPENAI_MODEL=gpt-5      # optional; or pass --model
     python3 scripts/translate_to_en.py _posts/2026-11-25-national_lang_uni_n_dialects-cn.md
 
     # Inspect the glossary / prompt without calling the API:
@@ -38,7 +42,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from auto_link import parse_frontmatter, split_chinese_title, split_english_title  # noqa: E402
 
-DEFAULT_MODEL = "claude-opus-5-5"
+# Override with --model or the OPENAI_MODEL environment variable (in CI: the
+# OPENAI_MODEL repository variable) without editing this file.
+DEFAULT_MODEL = os.environ.get("OPENAI_MODEL") or "gpt-5"
 
 # People without their own page, spelled the way existing English posts do.
 EXTRA_NAMES = {
@@ -124,34 +130,57 @@ def chunk_paragraphs(body: str, max_chars: int) -> list[str]:
 
 
 def translate(text: str, glossary: dict[str, str], model: str) -> str:
-    import anthropic
+    from openai import OpenAI
 
-    client = anthropic.Anthropic()
+    client = OpenAI()  # reads OPENAI_API_KEY
     gloss = "\n".join(f"{k} → {v}" for k, v in glossary.items())
-    resp = client.messages.create(
+    # Only model + messages: temperature / max_tokens are rejected by some
+    # newer (reasoning) models, so leave them at the model's defaults.
+    resp = client.chat.completions.create(
         model=model,
-        max_tokens=16000,
-        system=SYSTEM_PROMPT,
-        messages=[{"role": "user", "content": f"Glossary:\n{gloss}\n\nTranslate:\n\n{text}"}],
+        messages=[
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": f"Glossary:\n{gloss}\n\nTranslate:\n\n{text}"},
+        ],
     )
-    return "".join(block.text for block in resp.content if block.type == "text").strip()
+    choice = resp.choices[0]
+    if choice.finish_reason == "length":
+        raise SystemExit("translation was cut off (output length limit); lower --chunk-chars")
+    return (choice.message.content or "").strip()
 
 
-def main() -> int:
+def english_path_for(cn_path: Path) -> Path:
+    """_posts/x-cn.md → _posts/x-en.md; people|glossary/x-cn.md → x.md (site convention)."""
+    stem = cn_path.name[: -len("-cn.md")]
+    if cn_path.parent.name == "_posts":
+        return cn_path.with_name(stem + "-en.md")
+    return cn_path.with_name(stem + ".md")
+
+
+TITLE_PROMPTS = {
+    "_posts": "Translate this article title only, no quotes or commentary: {}",
+    "people": ("Give only this person's name as the English page title, in the site's style, e.g. "
+               "'黎锦熙,字劭西' → 'Li Jinxi, courtesy name Shaoxi', '崔骥' → 'Tsui Chi': {}"),
+    "glossary": "Translate this glossary term only, no quotes or commentary: {}",
+}
+
+
+def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cn_post", type=Path)
     ap.add_argument("--model", default=DEFAULT_MODEL)
     ap.add_argument("--chunk-chars", type=int, default=6000, help="max Chinese characters per request")
     ap.add_argument("--dry-run", action="store_true", help="print glossary and chunks, don't call the API")
-    ap.add_argument("--force", action="store_true", help="overwrite an existing -en.md")
-    args = ap.parse_args()
+    ap.add_argument("--force", action="store_true", help="overwrite an existing English page")
+    args = ap.parse_args(argv)
 
     src = args.cn_post.resolve()
     if not src.name.endswith("-cn.md"):
         raise SystemExit(f"{src} is not a -cn.md file")
-    dest = src.with_name(src.name[: -len("-cn.md")] + "-en.md")
+    dest = english_path_for(src)
+    kind = src.parent.name if src.parent.name in TITLE_PROMPTS else "_posts"
     if dest.exists() and not args.force and not args.dry_run:
-        print(f"{dest} exists; pass --force to overwrite", file=sys.stderr)
+        print(f"{dest.relative_to(ROOT)} already exists; pass --force to overwrite", file=sys.stderr)
         return 1
 
     text = src.read_text(encoding="utf-8")
@@ -161,24 +190,31 @@ def main() -> int:
     chunks = chunk_paragraphs(body, args.chunk_chars)
 
     if args.dry_run:
+        print(f"→ {dest.relative_to(ROOT)}")
         print("Glossary:")
         for k, v in glossary.items():
             print(f"  {k} → {v}")
         print(f"\n{len(chunks)} chunk(s): {[len(c) for c in chunks]} chars")
         return 0
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        raise SystemExit("ANTHROPIC_API_KEY is not set")
+    if not os.environ.get("OPENAI_API_KEY"):
+        raise SystemExit("OPENAI_API_KEY is not set")
 
-    title = translate(f"Translate this article title only: {fm.get('title', '').strip(chr(34))}",
-                      glossary, args.model).strip('"')
+    cn_title = fm.get("title", "").strip().strip('"')
+    title = translate(TITLE_PROMPTS[kind].format(cn_title), glossary, args.model)
+    title = title.strip().strip('"').splitlines()[0]
     out_body = "\n\n".join(translate(c, glossary, args.model) for c in chunks)
 
     header = text[:body_start]
-    header = re.sub(r"^title:.*$", f'title: "{title}"', header, count=1, flags=re.M)
+    # Posts quote the title; people/glossary titles stay bare because
+    # auto_link.py reads them verbatim to build its name registry.
+    title_line = f'title: "{title}"' if kind == "_posts" else f"title: {title}"
+    header = re.sub(r"^title:.*$", lambda _: title_line, header, count=1, flags=re.M)
     header = re.sub(r"^lang:.*$", "lang: English", header, count=1, flags=re.M)
+    header = re.sub(r"^aka:.*\n", "", header, flags=re.M)  # English pages carry names in the title
     author = fm.get("author", "")
     if author:
-        header = re.sub(r"^author:.*$", f"author: {glossary.get(author, author)}", header, count=1, flags=re.M)
+        en_author = glossary.get(author, author)
+        header = re.sub(r"^author:.*$", lambda _: f"author: {en_author}", header, count=1, flags=re.M)
     dest.write_text(header + "\n" + out_body + "\n", encoding="utf-8")
     print(dest.relative_to(ROOT))
     return 0
