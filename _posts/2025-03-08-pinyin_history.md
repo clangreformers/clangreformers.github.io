@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A Little History of Pinyin
-date:  2025-02-28 14:00:00 -0000
+date:  2025-03-08 14:00:00 -0000
 categories: jekyll update
 ref: pinyin-history
 lang: English
@@ -11,13 +11,13 @@ timeline_era: 5
 
 Author: Yun Wang
 
-Chinese characters are often pictograms, which makes the biggest challenge in learning them the fact that the way they are written is unrelated to their pronunciation. In ancient China, recognizing characters relied entirely on reading thousands of books. Now, with the advent of Pinyin, it's much more convenient. As long as you master Pinyin, you can read and recognize characters with the help of a dictionary.
+Hanyu Pinyin was introduced in mainland China in the 1950s and is now familiar to Chinese speakers everywhere. Yet the history of phonetic spelling in China goes back some 1,700 years, and how it developed over that time is little known. And although these systems are all called pinyin or phonetic scripts, their historical standing and roles differed greatly.
 
-**Fanqie (反切)**
+**Fanqie (反切): A Tool for Phonetic Notation That Lasted a Thousand Years**
 
-Ancient Chinese dictionaries also had annotations for pronunciation. At that time, the method used for annotation was the fanqie technique, which employed two characters to indicate the pronunciation of another character. For example, in Xu Shen's "Shuowen Jiezi," the fanqie for "帝" (dì) was "都計切" (or: 都計反). The initials of the character being annotated match that of the first character in the fanqie (the initial of "帝" is the same as that of "都," both being d), while the finals and tone of the annotated character match those of the second character in the fanqie (the rhyme and tone of "帝" is the same as that of "計," both being i and in the fourth tone). This method is essentially just a form of annotation and could not possibly serve as a tool for literacy, because one must first grasp the correct pronunciations of a significant number of characters to read other characters. Moreover, many characters have multiple pronunciations, and some characters are pronounced differently in various regions.
+The fanqie method was invented at the end of the Eastern Han dynasty, in the course of translating Sanskrit Buddhist scriptures. When people compared Sanskrit pronunciation with Chinese pronunciation, they discovered that the sound of a Chinese character has an initial-and-rhyme structure, and so they devised a way of spelling the pronunciation of one character with two other characters. This is the fanqie method. For example, in Xu Shen's "Shuowen Jiezi," the fanqie for "帝" (dì) is "都計切" (also written "都計反"). The character being annotated, "帝," shares its initial with the first fanqie character, "都": both are "d." Its final and tone match those of the second fanqie character, "計": both are "i" in the departing (fourth) tone. As this shows, the method could only serve as phonetic notation and could never become a tool for learning to read, because one must already know the correct pronunciation of a good number of characters before one can read any others. And it was completely unable to deal with characters that have more than one reading. Even so, the method remained in use for a thousand years, into the early Republic of China.
 
-**Missionaries Were the First to Invent Pinyin**
+**Foreign Missionaries Were the First to Invent Pinyin**
 
 If we talk about the conscious use of letters to create a phonetic system for Chinese characters, it was indeed the foreigners, particularly missionaries, who paved the way. Almost without exception, they were missionaries whose primary motivation for inventing Pinyin was to facilitate their evangelizing efforts.
 
@@ -29,7 +29,7 @@ In 1605, Italian missionary Matteo Ricci and Father Xu Guangqi compiled "The Mir
 
 ![image](/assets/imgs/mingji_roman_zhuyin.jpg "Ming Dynasty's European Art and Romanized Phonetics"){: width="300" }
 
-Ming Dynasty's European Art and Romanized Phonetics
+"Ming Dynasty's European Art and Romanized Phonetics"
 
 **Nicolas Trigault** (French missionary, 1577-1628, also known as "Sih Biao")
 
@@ -37,9 +37,9 @@ Ming Dynasty's European Art and Romanized Phonetics
 
 In 1626, French missionary Nicolas Trigault completed "Xi Ru Er Mu Zi" (Western Scholars' Resources). This book is divided into three volumes: the first volume, "Introduction to Translation and Pronunciation," serves as a general overview; the second volume, "List of Sound and Rhyme Tables," is an index based on phonetics; the third volume, "List of Word and Sound Tables," is based on characters to find phonetic pronunciations. Trigault created twenty-nine letters, consisting of five "self-resonant" vowels, twenty "co-resonant" consonants, and another four "non-resonant" consonants, which were used in other countries but not in China. Thus, the practical set includes twenty-five letters. This is the first phonetic radical dictionary, with its phonology based on the Nanjing dialect of the Ming dynasty.
 
-![image](/assets/imgs/nicolas_trigault_alphabet.jpg "'Western Scholars' Ears and Eyes': Latin Alphabet"){: width="300" }
+![image](/assets/imgs/nicolas_trigault_alphabet.jpg "Nicolas Trigault's 'Western Scholars' Ears and Eyes'"){: width="300" }
 
-"Western Scholars' Ears and Eyes": Latin Alphabet
+Nicolas Trigault's "Western Scholars' Ears and Eyes"
 
 **Georgius Candidius** (Dutch missionary, 1597-1647)
 
@@ -61,12 +61,11 @@ Selections of Chinese Literature in Cantonese Dialect
 
 "Elementary Studies in the Tang Language Character": Latin Letters, Minnan
 
-In 1852, "Elementary Studies in the Tang Language Character" was published. This was a textbook on vernacular writing compiled by Talmage and others, serving as a learning material for the orthography of Minnan language in Latin letters. The pastor from America, John Van Nest Talmage...
-The most precious 42 years of his life were dedicated to Xiamen. He discovered the phonetic rules of the Minnan dialect and tried to combine it with Latin letters to create a simple and easy-to-learn system of Minnan phonetic writing, resulting in a book. In addition, he also compiled a "Xiamen Sound Dictionary," which was published in 1894. The Minnan phonetic writing laid the foundation for the phonetic movement among the Chinese.
+In 1852, "Elementary Studies in the Tang Language Character" was published. This was a textbook on vernacular writing compiled by Talmage and others, serving as a learning material for the orthography of Minnan language in Latin letters. The pastor from America, John Van Nest Talmage, dedicated the most precious 42 years of his life to Xiamen. He discovered the phonetic rules of the Minnan dialect and tried to combine it with Latin letters to create a simple and easy-to-learn system of Minnan phonetic writing, resulting in a book. In addition, he also compiled a "Xiamen Sound Dictionary," which was published in 1894. The Minnan phonetic writing laid the foundation for the phonetic movement among the Chinese.
 
-**The phonetic movement led by southern China**
+**The Qieyin Movement: Replacing Chinese Speech and Writing with Letters or Symbols**
 
-Missionaries were the creators of Chinese phonetics, and the earliest Chinese participants in phonetic practice had countless connections with them. This phase is referred to by later generations as the "phonetic movement period."
+Apart from the missionaries, the first in China to put phonetic spelling into practice came from Fujian, Guangdong and the southern coastal regions, which had countless ties with the missionaries. This took place from the late nineteenth to the early twentieth century, a period later linguists named the "Qieyin (phonetic spelling) Movement period." The Qieyin activists favored Latin letters or shorthand symbols. Most of them aimed to enlighten the people and eradicate illiteracy: they wanted the scripts or symbols they invented to give the spoken language a phonetic notation and to stand in for the written characters, solving the problem of Chinese being hard to learn. These inventions caught on only in certain regions and never became mainstream.
 
 **Lu Gengzhang** (from Tong'an, Fujian, 1854-1928, courtesy name Xueqiao
 
@@ -132,9 +131,9 @@ The languages of the eighteen provinces are characterized by simple characters a
 
 Wang Bingyao's "Pinyin Alphabet"
 
-**The simplification movement that arose in Northern China**
+**The Simplified Character Movement: Replacing Complex Chinese Characters with Phonetic Simplified Characters**
 
-The phonetic movement focused on Latin-based phonetics and shorthand symbols, primarily concentrated in regions active with Min and Cantonese missionary activity, and failed to become mainstream. However, the "Simplified Character Movement," which emerged in Northern China in the early twentieth century, had a relatively wider influence.
+The "Simplified Character Movement" that arose in northern China in the early twentieth century was comparatively mature and had a wider influence. Most schemes of this period spelled Chinese characters with letters. Their guiding principle was "from sound to character," and their goal was to help the population learn to read quickly and become enlightened. Many of the techniques came from Japan, and the simplified characters mostly resembled Chinese character components or Japanese katakana.
 
 **Wang Zhao** (from Ninghe County, Zhili Province, now Ninghe District, Tianjin City, 1859-1933, courtesy name Xiaohang, pseudonym Luzhongqiongshi, and also known as Shuizhong)
 
@@ -208,8 +207,7 @@ During this stage, various pinyin schemes emerged like bamboo shoots after rain,
 
    *"Instructions on Sound-based Characters"* (see below): Chinese character strokes; double-sound.
 
-   This is the stroke-based sound character scheme published by Zheng Donghu in 1910, also at the end of the Qing Dynasty...
-The last type of phonetic character scheme.
+   This is the stroke-based sound character scheme published by Zheng Donghu in 1910, and also the last of the late-Qing phonetic character schemes.
 
 ![image](/assets/imgs/zheng_donghu_qieyin.jpg "Zheng Donghu's 'Phonetic Character Manual'"){: width="300"}
 
@@ -235,11 +233,7 @@ Yang Qiong and Li Wenzhi's 'Xing Sheng Tong'
 
 "Jiangsu New Letters": Latin letters (including five inverted letters and one horizontal letter); Wu pronunciation; phoneme system
 
-In the preface of the original book "Jiangsu New Letters," published by Zhu Wenxiong in 1906, it states: "I believe that instead of creating new characters that the world has never seen, it is better to adopt characters that are universally recognized. Therefore, I have adopted the European letters, retaining their original pronunciations or altering them, while also creating six additional characters to fill the gaps. In total, there are thirty-two letters, two altered sounds, eleven compound sounds, and nine familiar sounds. The altered sounds are denoted by dots, the compound sounds form a single sound from two vowels, and the familiar sounds form a single sound from two falling tones. We study the rhymes above and use fanqie below, while also referencing Roman and English phonetic spellings to create a new writing system." The six characters created by Zhu are the inverted e, and
-Here is the English translation of the provided text:
-
-
-"r, t, f, l, and horizontal c, what they represent by double sounds refers to diphthongs, and the so-called熟音 refers to the sounds marked by double consonants. As for the method of tone marking, Zhu already knew how to use letters and avoid additional symbols.
+In the preface of the original book "Jiangsu New Letters," published by Zhu Wenxiong in 1906, it states: "I believe that instead of creating new characters that the world has never seen, it is better to adopt characters that are universally recognized. Therefore, I have adopted the European letters, retaining their original pronunciations or altering them, while also creating six additional characters to fill the gaps. In total, there are thirty-two letters, two altered sounds, eleven compound sounds, and nine familiar sounds. The altered sounds are denoted by dots, the compound sounds form a single sound from two vowels, and the familiar sounds form a single sound from two falling tones. We study the rhymes above and use fanqie below, while also referencing Roman and English phonetic spellings to create a new writing system." The six characters created by Zhu are an inverted e, r, t, f and l, and a horizontal c. What he calls "double sounds" are diphthongs, and what he calls "familiar sounds" are the initials written with two consonant letters. As for marking tones, Zhu already knew to use letters and avoid diacritics.
 
 ![image](/assets/imgs/zhu_wenxiong_character.jpg "Zhu Wenxiong's 'Jiangsu New Alphabet'"){: width="300" }
 
@@ -257,29 +251,31 @@ Liu Mengyang's 'Chinese Phonetic Book'
 
 Fourth, in other forms, there are characters resembling Manchu script, such as Ma Ti Gan's 'Chuan Yin Zi Biao' and 'Latest Yue Fu Zi Biao' from Linqu, Hebei (Sanhe); and those resembling musical notes, such as Zheng Zhenling's 'Simple New Characters' from Xiangshan, Guangdong, etc.
 
-**Introduction of Zhuyin Symbols**
+**The Introduction of Zhuyin Fuhao Marked the Arrival of True Phonetic Notation**
 
-In 1913, the Republic of China held a meeting of the Pronunciation Unification Association, where there was heated debate over what kind of pinyin to use. At that time, there were mainly three factions: the "Radical Faction" represented by Wang Zhao and others; the "Symbol Faction" represented by Ma Ti Gan and others; and the Roman Alphabet Faction represented by Wu Jingheng and others. As a result, the representatives from Zhejiang, relying on their numbers and with proposals from Ma Yuzhao, Zhu Xizu, Xu Shouchang, Qian Daosun, Zhou Shuren, and others, passed the "Phonetic Alphabet" for temporary use in determining pronunciation, which was initially proposed by their teacher Zhang Binglin in his work 'Refuting the Use of a Universal Language in China'. After revisions, it was confirmed to be 39 letters, officially issued by the Ministry of Education in 1918. In 1920, the number of Zhuyin letters increased to 40. In 1930, the Zhuyin letters were renamed "Zhuyin Symbols." The phonetic symbols are still in use in Taiwan.
+In 1913, the Republic of China's [Pronunciation Standardization Association]({{ site.baseurl }}{% link glossary/pronunciation.md %}) met and argued endlessly over which phonetic system to adopt. There were three main factions: the "Radical Faction" represented by Wang Zhao and others; the "Symbol Faction" represented by Ma Tiqian and others; and the Roman Alphabet Faction represented by Wu Jingheng and others. In the end, the Zhejiang delegates, by virtue of their numbers, carried the "Sound-Recording Alphabet" proposed by Ma Yuzao, Zhu Xizu, Xu Shoushang, Qian Daosun, Zhou Shuren and others for temporary use in standardizing pronunciation. Its creator was none other than their teacher Zhang Binglin, who had put the scheme forward in "Refuting the Proposal to Use Esperanto in China." After revision the scheme was fixed at 39 letters and officially promulgated by the Ministry of Education in 1918. In 1920 the Zhuyin alphabet grew to 40 letters. The Zhuyin alphabet was phonetic notation in the true sense: it could serve only as a tool for learning characters, not as a script. To avoid misunderstanding about its function, the Zhuyin alphabet (Zhuyin Zimu) was renamed "Zhuyin Fuhao" (phonetic symbols) in 1930, and it is still in use in Taiwan today.
 
-**The Introduction of Mandarin Romanization**
+**Gwoyeu Romatzyh: A Romanized Chinese Script Created by Republican-Era Linguists**
 
-In 1923, the fifth regular meeting of the Preparatory Committee for the Standardization of Mandarin in the Republic of China decided to form the "Mandarin Romanization Committee." Several key members of the committee, including Zhao Yuanren, Liu Banong, Li Jinxie, Qian Xuantong, Lin Yutang, and [Wang Yi]({{ site.baseurl }}{% link people/wangyi.md %}), formed a group known as the "Several People's Committee." From September 1925, they dedicated an entire year to researching Mandarin Romanization, which was announced by the Academia Sinica in 1928 and named the "Mandarin Romanization Phonetic Method," utilizing 26 standard Latin letters. Thus, there were two systems for Mandarin phonetics: one was the Zhuyin Fuhao (Bopomofo) and the other was the Mandarin Romanization Phonetic Method, and both were used concurrently. In 1940, the Ministry of Education's Mandarin Promotion Committee resolved to rename the "Mandarin Romanization Phonetic Method" to "Transliteration Symbols." Zhuyin Fuhao, derived from Chinese characters, was generally easier for illiterate citizens to accept, while Mandarin Romanization also played an irreplaceable role in fields such as telegraphs. Various dictionaries published during this period adopted both systems of phonetics.
+In 1923, the fifth regular session of the Republic of China's [Preparatory Committee for the Unification of the National Language]({{ site.baseurl }}{% link glossary/preparation.md %}) resolved to form a "National Romanization Committee." Several of its key members, Zhao Yuanren, Liu Bannong, [Li Jinxi]({{ site.baseurl }}{% link people/lijinxi.md %}), Qian Xuantong, Lin Yutang and [Wang Yi]({{ site.baseurl }}{% link people/wangyi.md %}), formed the "[Several Persons' Club]({{ site.baseurl }}{% link glossary/persons.md %})." Starting in September 1925, they spent a full year devising the "Gwoyeu Romatzyh Phonetic System" using the 26 standard Roman letters, and it was officially promulgated by the Ministry of Universities of the Republic of China in 1928. National phonetic notation thus had two forms, Zhuyin Fuhao and Gwoyeu Romatzyh, used side by side. In 1940, the Ministry of Education's [National Language Promotion Committee]({{ site.baseurl }}{% link glossary/committee.md %}) resolved to rename the "Gwoyeu Romatzyh Phonetic System" the "Transliteration Symbols," and the dictionaries published in this period all used both forms of notation. In fact, the linguists did not invent Gwoyeu Romatzyh as a second form of phonetic notation. They had a longer-term vision for the national language: they believed that sooner or later Chinese would be replaced by a phonetic, romanized script. They also planned to romanize all of China's dialects and absorb them into Chinese, while foreign words with no Chinese equivalent could enter romanized Chinese directly and become part of it, no longer limited by square characters. This would greatly enrich the Chinese vocabulary. However, in a climate of nationalism, Gwoyeu Romatzyh met with widespread opposition, and in the end it played only a very minor role in applications such as telegraphy.
 
-![image](/assets/imgs/national_pronounciation_table.jpg "The Mandarin Phonetic Alphabet announced by the Academia Sinica in 1928"){: width="200" }
+![image](/assets/imgs/national_pronounciation_table.jpg "The National Phonetic Alphabet Table promulgated by the Ministry of Universities in 1928, covering both Zhuyin Fuhao and Gwoyeu Romatzyh"){: width="200" }
 
-Mandarin Phonetic Alphabet announced by the Academia Sinica in 1928
+The National Phonetic Alphabet Table promulgated by the Ministry of Universities in 1928, covering both Zhuyin Fuhao and Gwoyeu Romatzyh
 
 **Modern Chinese Pinyin Ultimately Becomes the Tool for Chinese Characters in Mainland China**
 
-After the establishment of the People's Republic of China in 1949, efforts were immediately made to develop a Pinyin scheme and to replace Chinese characters with phonetic scripts. A civil organization called the "Chinese Character Reform Association" set up a "Pinyin Scheme Research Committee" to discuss which letters should be used in the Pinyin scheme. In October 1955, a national conference on character reform was held in Beijing, where representatives were presented with six Pinyin schemes: four were based on the brush strokes of Chinese characters, one was Latin alphabet-based, and one was Slavonic alphabet-based. Ultimately, Mao Zedong agreed to adopt the Latin alphabet scheme, which was approved at a central meeting. Over the years of discussions on the Chinese Pinyin scheme, various plans were designed totaling more than 3,300, making this scheme regarded as a product of collective wisdom. In February 1956, the Character Reform Committee published the "Chinese Pinyin Scheme (Draft)" and publicly solicited opinions. This draft contained 31 letters. In February 1958, the first session of the Fifth National People's Congress officially passed the "Chinese Pinyin Scheme," which used 26 letters. After this scheme was adopted,
+After the establishment of the People's Republic of China in 1949, efforts were immediately made to develop a Pinyin scheme and to replace Chinese characters with phonetic scripts. A civil organization called the "Chinese Character Reform Association" set up a "Pinyin Scheme Research Committee" to discuss which letters should be used in the Pinyin scheme. In October 1955, a national conference on character reform was held in Beijing, where representatives were presented with six Pinyin schemes: four were based on the brush strokes of Chinese characters, one was Latin alphabet-based, and one was Slavonic alphabet-based. Ultimately, Mao Zedong agreed to adopt the Latin alphabet scheme, which was approved at a central meeting. Over the years of discussions on the Chinese Pinyin scheme, various plans were designed totaling more than 3,300, making this scheme regarded as a product of collective wisdom. In February 1956, the Character Reform Committee published the "Chinese Pinyin Scheme (Draft)" and publicly solicited opinions. This draft contained 31 letters. In February 1958, the Fifth Session of the First National People's Congress officially adopted the "Chinese Pinyin Scheme," which in its final form had 26 letters. Once this scheme was adopted, "Zhuyin Fuhao" and "Gwoyeu Romatzyh" were abolished, and Hanyu Pinyin has been used together with Putonghua in mainland China ever since.
 
-"Zhuyin Fuhao" and "Guoyu Luomazi" have been used in conjunction with Mandarin in mainland China to this day.
+By comparison, although Zhuyin Fuhao and Hanyu Pinyin look different, they correspond closely in phonetic structure and function. Both continue the logic of traditional Chinese phonology, in which an "initial" is combined with a "final," and almost every Zhuyin symbol has a precise counterpart letter or letter combination in Hanyu Pinyin. The reason is that by the time Hanyu Pinyin appeared, the [National Language Movement]({{ site.baseurl }}{% link glossary/movement.md %}) had already built a fairly complete and standardized system for Chinese, expressed, promulgated or circulated in works such as the "Common Characters in National Pronunciation" and the "[National Language Dictionary]({{ site.baseurl }}{% link glossary/national-language-dict.md %})." The introduction of Hanyu Pinyin was entirely due to the change of regime in mainland China: the new ruling Communist Party insisted on the Latinization Movement ideas put forward by the former Soviet Union, not because the existing scheme was unsuitable. Originally, the National Language Movement had chosen not to base Zhuyin Fuhao on Western letters precisely because the general level of education was so low and acceptance of Western scripts so poor. The advocates of the Latinization Movement opposed the national language and Zhuyin Fuhao established by the National Language Movement, yet apart from the Latinization scheme that Soviet linguists had drawn up for the Chinese spoken by an ethnic minority within Soviet borders, they had no scheme of their own. Look, too, at who drafted Hanyu Pinyin: its core members were Wang Li, Lu Zhiwei and [Li Jinxi]({{ site.baseurl }}{% link people/lijinxi.md %}). Wang Li was a student of Zhao Yuanren, and Lu Zhiwei was originally a psychologist whose linguistics mainly applied Western methods such as mathematical statistics to the study of phonology. It is easy to see that within this three-man team, the guiding ideas of the former National Language Movement were still at work.
+
+Today in mainland China, many people who received their primary education during the Republican era still know only Zhuyin Fuhao, while those who went to primary school after the 1960s no longer understand Zhuyin Fuhao at all. In Taiwan, although Zhuyin Fuhao still predominates, more and more people prefer Hanyu Pinyin as computer use has spread. Gwoyeu Romatzyh has become history, and only in the spelling of some personal and place names can we still find traces of it.
 
 ![image](/assets/imgs/modern_chinese_pinyin_zhuyin_comparison_table.jpg "Modern Chinese Pinyin and Zhuyin Comparison Table"){: width="300" }
 
 Modern Chinese Pinyin and Zhuyin Comparison Table
 
-It has been 500 years since Matteo Ricci invented the first Chinese phonetic system. The development of Chinese phonetics has not made significant progress since then. Aside from eradicating illiteracy, Pinyin has not achieved the goal of truly connecting sounds and meanings, nor has it integrated with the world, to seamlessly integrate political, legal, religious, economic, and technological vocabulary — which is lacking in the Chinese language — into the Mandarin language system, which aligns perfectly with China's thousands of years of being confined within a feudal mindset. All changes are either mixed with personal preferences or reflect the personal will of rulers. We find that the Latinization movement on the left is not mentioned at all in Li Jinxu's "Overview of the Guoyu Movement" published in 1935, while books related to the Guoyu movement on the mainland after 1949 have almost completely erased the right-wing-led Guoyu movement. Such an attitude, when it comes to the academic issue of language and script, cannot help but be seen as a tragedy.
+From fanqie to today's Hanyu Pinyin, after a thousand years of development, Chinese phonetic spelling has finally played a huge role in eradicating illiteracy. But the Chinese language itself has not achieved the goal of "sound entering the mind" (聲入心通), nor has it connected with the world. New Western vocabulary in politics, law, religion, economics, science and technology has found it hard to enter the national language, leaving Chinese with a far smaller vocabulary than Western languages. This fits perfectly with China's failure, over thousands of years, to leave a feudal mindset behind. In such an environment, everything is either an expression of the rulers' will or an amplification of the preferences of certain groups. We find that the left-wing Latinization Movement is not mentioned at all in [Li Jinxi]({{ site.baseurl }}{% link people/lijinxi.md %})'s "Outline History of the National Language Movement" (1935), while after 1949 the relevant books in mainland China all but erased the right-wing-led National Language Movement. Such an attitude towards an academic question is nothing short of a tragedy.
 
 References:
 
@@ -287,7 +283,7 @@ References:
 
 "Connecting Sounds to Meaning" by Wang Dongjie, Beijing Normal University Press Group (2019)
 
-"Overview of the Guoyu Movement" by Li Jinxu, Commercial Press (2011)
+"Outline History of the National Language Movement" by [Li Jinxi]({{ site.baseurl }}{% link people/lijinxi.md %}), Commercial Press (2011)
 
 "Discussion Collection of the Draft Plan for Chinese Phonetics" by Script Reform Press (1957)
 
@@ -296,3 +292,5 @@ References:
 "Chinese Modern Language Planning: Theory and Practice" by Gao Wuzhi
 
 "History of the Evolution of Chinese Pinyin Letters" by Luo Changpei
+
+Revised November 30, 2026 in Beijing

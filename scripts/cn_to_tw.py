@@ -40,6 +40,13 @@ PHRASE_FIXUPS = {
     "迴歸熱": "回歸熱",  # relapsing fever
     "添制": "添製",
     "王東傑": "王東杰",  # author of 《声入心通》; personal names keep their own character
+    "幹治士": "干治士",  # Georgius Candidius; transliterated name, not 幹
+    "雲：「": "云：「",  # 云 = "says" before a quotation, not 雲 (cloud)
+    "餘以為": "余以為",  # 余 = "I" in classical quotations
+    "復母音": "複母音",  # compound vowel (复 = 複, not 復)
+    "復主音": "複主音",
+    "白話字併成書": "白話字並成書",  # 并 = 並 (and), not 併
+    "羅馬化併入": "羅馬化並入",
 }
 
 _converter = opencc.OpenCC("s2tw")
