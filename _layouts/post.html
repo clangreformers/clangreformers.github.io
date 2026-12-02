@@ -47,7 +47,7 @@ layout: default
     <a href="{{ home_url }}" class="return-btn"><span class="arrow">&#8592;</span>{{ home_label }}</a>
   </div>
   <header class="post-header">
-    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <h1 class="post-title p-name" itemprop="name headline">{% include title-tag.html tag=page.tag img=page.tag_img %}{{ page.title | escape }}</h1>
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
         {{ page.date | date: "%b %-d, %Y" }}

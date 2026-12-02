@@ -5,6 +5,8 @@ date: 2026-11-30 14:00:00 -0000
 categories: history
 lang: English
 ref: zhuyin-n-pinyin
+tag: Tip
+tag_img: /assets/imgs/tags/tip-en.png
 timeline_era: 5
 author: Yun Wang
 ---

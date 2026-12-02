@@ -10,7 +10,7 @@
         {% for post in era_posts %}
             {% assign post_era = post.timeline_era | plus: 0 %}
             {% if post_era == era_index %}
-            <li><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></li>
+            <li>{% include title-tag.html tag=post.tag img=post.tag_img %}<a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></li>
             {% endif %}
         {% endfor %}
         </ul>

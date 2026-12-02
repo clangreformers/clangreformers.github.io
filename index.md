@@ -62,7 +62,7 @@ glossaryNpeople-banvar: glossaryNpeople-banner.md
           {% for post in posts %}
           <li>
             <h2>
-              <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+              {% include title-tag.html tag=post.tag img=post.tag_img %}<a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
             </h2>
 
             <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}

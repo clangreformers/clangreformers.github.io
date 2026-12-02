@@ -1,0 +1,10 @@
+{%- comment -%}
+  Badge shown before a post title, from the post's front matter:
+    tag:     小贴士 / 小貼士 / Tip   (text; also the image's alt text)
+    tag_img: /assets/imgs/tags/tip-cn.png   (optional seal image)
+  With tag_img it renders the seal image, otherwise a text pill.
+  Usage: {% include title-tag.html tag=post.tag img=post.tag_img %}
+  Styled in _includes/head.html (.title-tag, .title-tag-seal); keep it outside the title link.
+{%- endcomment -%}
+{%- if include.img -%}<img class="title-tag-seal" src="{{ include.img | relative_url }}" alt="{{ include.tag | escape }}" title="{{ include.tag | escape }}">
+{%- elsif include.tag -%}<span class="title-tag">{{ include.tag | escape }}</span>{%- endif -%}

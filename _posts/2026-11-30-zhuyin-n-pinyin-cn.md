@@ -5,6 +5,8 @@ date: 2026-11-30 14:00:00 -0000
 categories: history
 lang: 简体中文
 ref: zhuyin-n-pinyin
+tag: 小贴士
+tag_img: /assets/imgs/tags/tip-cn.png
 timeline_era: 5
 author: 王昀
 ---
