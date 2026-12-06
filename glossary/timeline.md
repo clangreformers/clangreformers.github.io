@@ -207,11 +207,11 @@ lang: English
   <div class="tl-item left">
     <div class="tl-card">
       <span class="tl-era">Era I · Late 19th c.</span>
-      <div class="tl-period">Phonetic Spelling Movement</div>
+      <div class="tl-period">Phonetic Spelling (Qieyin) Movement</div>
       <ul>
-        <li><span class="year">1892</span> — Lu Xizhang published <em>First Steps to Clarity at a Glance</em>, marking an important start for romanized phonetic schemes.</li>
-        <li>Wei Xu's <em>Rapid Sound Transmission Characters</em>, Qi Baoqi's <em>Easy Character Method</em>, and Wang Zhao's <em>Pinyin Method</em> followed in close succession.</li>
-        <li>The movement was civil and commercial in character, originating from the private sector.</li>
+        <li><span class="year">1892</span> — Lu Zhuangzhang published <em>China's First Quick-Cut New Phonetic Script</em> (中国第一快切音新字), a romanized scheme for the Amoy (Xiamen) dialect.</li>
+        <li>Similar and influential phonetic schemes of the same period include Cai Xiyong's <em>Rapid Sound-Transmitting Script</em> (传音快字), Shen Xue's <em>Primary Sounds of a Flourishing Age</em> (盛世元音), Li Jiesan's <em>Quick Script for the Min Dialect</em> (闽腔快字), and Wang Bingyao's <em>Phonetic Spelling Manual</em> (拼音字谱).</li>
+        <li>The movement in this period was local and grassroots.</li>
       </ul>
     </div>
   </div>
@@ -219,10 +219,9 @@ lang: English
   <div class="tl-item right">
     <div class="tl-card">
       <span class="tl-era">Era II · 1900–1912</span>
-      <div class="tl-period">Simplified Character Movement</div>
+      <div class="tl-period">Simplified Script (Jianzi) Movement</div>
       <ul>
-        <li><span class="year">1900</span> — Wang Zhao published <em>Mandarin Combined Phonetic Alphabet</em>, more developed than earlier cut-sound work, and began wide promotion.</li>
-        <li>Phonetic teaching and Mandarin instruction flourished, still in a non-governmental capacity.</li>
+        <li><span class="year">1900</span> — Wang Zhao published the <em>Mandarin Combined-Sound Alphabet</em> (官话合声字母), a stroke-based phonetic alphabet using Beijing Mandarin as its standard. Endorsed and supported by some officials, it was for a time widely used in Beijing and Zhili, though it still spread through non-governmental channels.</li>
       </ul>
     </div>
   </div>
@@ -230,12 +229,12 @@ lang: English
   <div class="tl-item left">
     <div class="tl-card">
       <span class="tl-era">Era III · 1913–1928</span>
-      <div class="tl-period">Zhuyin Alphabet Movement</div>
+      <div class="tl-period">Zhuyin Alphabet + Vernacular (Baihua) Movement</div>
       <ul>
-        <li><span class="year">1913</span> — The Ministry of Education convened the Pronunciation Unification Conference, fixing the standard pronunciation of 6,500 characters and creating today's Zhuyin symbols.</li>
-        <li><span class="year">1916</span> — The Beiyang Government formally approved the National Alphabet; teaching and promotion began.</li>
-        <li><span class="year">1918</span> — Zhuyin was officially promulgated nationwide; the National Language Dictionary was published.</li>
-        <li><span class="year">1920</span> — The Chinese Character Commission was reorganized; schools began Zhuyin-based education.</li>
+        <li><span class="year">1913</span> — The Ministry of Education of the Republic of China convened the first Pronunciation Unification Conference, which voted on the readings of more than 6,500 characters and adopted the Zhuyin alphabet.</li>
+        <li><span class="year">1916</span> — The National Language Research Society was founded, advocating "unity of speech and writing" (言文一致) and "unification of the national language" (国语统一).</li>
+        <li><span class="year">1919</span> — The Preparatory Committee for the Unification of the National Language was established; the Zhuyin alphabet was officially promulgated, and the <em>Dictionary of National Pronunciation</em> (国音字典) was published.</li>
+        <li><span class="year">1920</span> — The Ministry of Education ordered that the school subject "Guowen" (national writing) be renamed "Guoyu" (national language), and schools began teaching in the vernacular written style.</li>
       </ul>
     </div>
   </div>
@@ -243,24 +242,24 @@ lang: English
   <div class="tl-item right">
     <div class="tl-card">
       <span class="tl-era">Era IV · 1928–1949</span>
-      <div class="tl-period">National Language Romanization</div>
+      <div class="tl-period">Gwoyeu Romatzyh + Promotion of the National Language</div>
       <ul>
-        <li><span class="year">1928</span> — The National Academy promulgated the Official National Language Romanization, marking its formal use as an official pinyin tool.</li>
-        <li><span class="year">1931</span> — The Soviet Academy of Sciences and the Chinese Language Reform Research Society issued a written standard.</li>
-        <li><span class="year">1932</span> — The Ministry of Education announced the National Language Romanization (Pinyin Guoyu), establishing a unified system.</li>
-        <li><span class="year">1940</span> — The four-tone edition of the National Language Dictionary was published as the everyday pinyin standard.</li>
+        <li><span class="year">1928</span> — The Chinese Dictionary Compilation Office was formally established, with the goal of setting a unified national-language standard.</li>
+        <li><span class="year">1928</span> — The Daxueyuan (the Republic's highest education authority) promulgated the <em>Gwoyeu Romatzyh Spelling Rules</em> (国语罗马字拼音法式), as the second form of the national phonetic alphabet after Zhuyin.</li>
+        <li><span class="year">1932</span> — The Ministry of Education issued the <em>Vocabulary of Common Characters in National Pronunciation</em> (国音常用字汇), the revised national pronunciation standard put into official effect.</li>
+        <li><span class="year">1948</span> — The four-volume <em>Dictionary of the National Language</em> (国语辞典) was published, marking the completion of the national-language standard. It became the standard for learning Chinese and, revised many times in Taiwan, remains in use today.</li>
       </ul>
     </div>
   </div>
 
   <div class="tl-item left">
     <div class="tl-card">
-      <span class="tl-era">Era V · 1949–1960 · PRC</span>
-      <div class="tl-period">Stage of Script Reform</div>
+      <span class="tl-era">Era V · 1949–1960 · Mainland China</span>
+      <div class="tl-period">Hanyu Pinyin + Simplified Characters</div>
       <ul>
-        <li><span class="year">1956</span> — The first pinyin scheme of the PRC was introduced, drawing the attention and cooperation of many linguists.</li>
-        <li><span class="year">1958</span> — The Scheme for the Chinese Phonetic Alphabet (Hanyu Pinyin) was promulgated as the legal phonetic system for Chinese.</li>
-        <li><span class="year">1960</span> — The Modern Chinese Dictionary was published, codifying character usage and laying the foundation for pinyin writing.</li>
+        <li><span class="year">1956</span> — The government of the People's Republic of China published the <em>Chinese Character Simplification Scheme</em> (汉字简化方案), which became the character standard in mainland China and remains in use today.</li>
+        <li><span class="year">1958</span> — The 5th Session of the 1st National People's Congress approved and promulgated the <em>Scheme for the Chinese Phonetic Alphabet</em> (汉语拼音方案). In mainland China, Hanyu Pinyin thereafter replaced Zhuyin as the tool for annotating the pronunciation of characters.</li>
+        <li><span class="year">1960</span> — The trial edition of the <em>Contemporary Chinese Dictionary</em> (现代汉语词典) was published. It became the standard for learning Chinese in mainland China and, revised and reissued many times, remains in use today.</li>
       </ul>
     </div>
   </div>

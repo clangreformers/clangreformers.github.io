@@ -188,9 +188,9 @@ lang: 繁體中文
       <span class="tl-era">第一階段 · 十九世紀末</span>
       <div class="tl-period">切音運動</div>
       <ul>
-        <li><span class="year">1892年</span>，盧戇章出版《一目了然初階》，為羅馬字注音方案的重要開端。</li>
-        <li>同時，魏旭等人的《傳音快字》、齊寶琦的《易字法》、王照等人的《拼音法》相繼問世。</li>
-        <li>這一時期的注音運動帶有民商性質，源於民間。</li>
+        <li><span class="year">1892年</span>，盧戇章出版《中國第一快切音新字》，為羅馬字廈腔拼音。</li>
+        <li>同期，蔡錫勇的《傳音快字》、沈學的《盛世元音》、力捷三的《閩腔快字》、王炳耀的《拼音字譜》都是類似的有影響的切音方案。</li>
+        <li>這一時期的切音運動是局地的、民間的。</li>
       </ul>
     </div>
   </div>
@@ -200,8 +200,7 @@ lang: 繁體中文
       <span class="tl-era">第二階段 · 1900–1912</span>
       <div class="tl-period">簡字運動</div>
       <ul>
-        <li><span class="year">1900年</span>，王照出版《官話合聲字母》，比此前切音運動更為成熟，開始有了廣泛的宣傳與推廣。</li>
-        <li>此外，注音教學及官話教學也大行其道，仍屬民間性質。</li>
+        <li><span class="year">1900年</span>，王照出版《官話合聲字母》，此為筆劃式注音字母，以北京官話為標準。該方案得到部分官員認可和支持，一度在北京和直隸地區風行，仍屬民間傳播方式。</li>
       </ul>
     </div>
   </div>
@@ -209,12 +208,12 @@ lang: 繁體中文
   <div class="tl-item left">
     <div class="tl-card">
       <span class="tl-era">第三階段 · 1913–1928</span>
-      <div class="tl-period">注音字母運動時期</div>
+      <div class="tl-period">注音字母+白話文運動</div>
       <ul>
-        <li><span class="year">1913年</span>，中華民國教育部召開「讀音統一會」，確定6500字的標準音，並制定現行的注音符號。</li>
-        <li><span class="year">1916年</span>，北洋政府正式確定「國定字母」，教學推廣工作開始。</li>
-        <li><span class="year">1918年</span>，注音字母正式頒行天下，《國語字典》出版。</li>
-        <li><span class="year">1920年</span>，教育部改組漢字委員會，學校開始推行注音教學。</li>
+        <li><span class="year">1913年</span>，中華民國教育部第一次讀音統一會召開，票決6500餘字的讀音，並確定注音字母方案。</li>
+        <li><span class="year">1916年</span>，國語研究會成立，主張「言文一致」和「國語統一」。</li>
+        <li><span class="year">1919年</span>，國語統一籌備會成立，注音字母正式公布，《國音字典》出版。</li>
+        <li><span class="year">1920年</span>，教育部通令改「國文」為「國語」，學校開始推行語體文教育。</li>
       </ul>
     </div>
   </div>
@@ -222,24 +221,24 @@ lang: 繁體中文
   <div class="tl-item right">
     <div class="tl-card">
       <span class="tl-era">第四階段 · 1928–1949</span>
-      <div class="tl-period">國語羅馬字運動階段</div>
+      <div class="tl-period">國語羅馬字+國語運動之推廣</div>
       <ul>
-        <li><span class="year">1928年</span>，「中國大學院」頒布《國語羅馬字》，作為正式拼音工具自此開始。</li>
-        <li><span class="year">1931年</span>，蘇聯科學院東方研究所與中國文字改革研究會頒布書面標準。</li>
-        <li><span class="year">1932年</span>，中華民國教育部公告《國語羅馬字》（拼音國語），確定羅馬拼音符號的統一制度。</li>
-        <li><span class="year">1940年</span>，《國語辭典》（四聲版）正式出版，成為日用國語與漢語標準的拼音依據。</li>
+        <li><span class="year">1928年</span>，「中國大辭典編纂處」正式成立，以制定統一的國語標準為工作目標。</li>
+        <li><span class="year">1928年</span>，中華民國大學院公布《國語羅馬字拼音法式》，作為繼注音符號後的國音字母第二式。</li>
+        <li><span class="year">1932年</span>，教育部簽發《國音常用字彙》，作為修訂後正式執行的國音標準。</li>
+        <li><span class="year">1948年</span>，《國語辭典》（四本版）正式出版，標誌著國語運動中國語標準制定的完成。《國語辭典》成為漢語學習的標準，後在臺灣經多次修訂沿用至今。</li>
       </ul>
     </div>
   </div>
 
   <div class="tl-item left">
     <div class="tl-card">
-      <span class="tl-era">第五階段 · 1949–1960 · 中華人民共和國</span>
-      <div class="tl-period">文字改革階段</div>
+      <span class="tl-era">第五階段 · 1949–1960 · 中國大陸</span>
+      <div class="tl-period">漢語拼音+簡化字</div>
       <ul>
-        <li><span class="year">1956年</span>，中華人民共和國推出第一套拼音方案，吸引大批文字學者關注與協作。</li>
-        <li><span class="year">1958年</span>，《中華人民共和國漢語拼音方案》正式頒布，成為法定的漢語注音方案。</li>
-        <li><span class="year">1960年</span>，《現代漢語詞典》出版，確立漢字規範，為拼音文字的推廣奠定基礎。</li>
+        <li><span class="year">1956年</span>，中華人民共和國政府公布《漢字簡化方案》，成為中國大陸漢字標準，一直沿用至今。</li>
+        <li><span class="year">1958年</span>，中華人民共和國第一屆全國人民代表大會第五次會議批准公布《漢語拼音方案》，在中國大陸，漢語拼音從此替代注音符號，成為漢字注音工具。</li>
+        <li><span class="year">1960年</span>，《現代漢語詞典》（試印本）出版，成為中國大陸漢語學習的標準，後經多次修訂再版，沿用至今。</li>
       </ul>
     </div>
   </div>

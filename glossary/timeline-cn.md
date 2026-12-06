@@ -188,9 +188,9 @@ lang: 简体中文
       <span class="tl-era">第一阶段 · 十九世纪末</span>
       <div class="tl-period">切音运动</div>
       <ul>
-        <li><span class="year">1892年</span>，卢戆章出版《一目了然初阶》，为罗马字注音方案的重要开端。</li>
-        <li>同时，魏旭等人的《传音快字》、齐宝琦的《易字法》、王照等人的《拼音法》相继问世。</li>
-        <li>这一时期的注音运动带有民商性质，源于民间。</li>
+        <li><span class="year">1892年</span>，卢戆章出版《中国第一快切音新字》，为罗马字厦腔拼音。</li>
+        <li>同期，蔡锡勇的《传音快字》、沈学的《盛世元音》、力捷三的《闽腔快字》、王炳耀的《拼音字谱》都是类似的有影响的切音方案。</li>
+        <li>这一时期的切音运动是局地的、民间的。</li>
       </ul>
     </div>
   </div>
@@ -200,8 +200,7 @@ lang: 简体中文
       <span class="tl-era">第二阶段 · 1900–1912</span>
       <div class="tl-period">简字运动</div>
       <ul>
-        <li><span class="year">1900年</span>，王照出版《官话合声字母》，比此前切音运动更为成熟，开始有了广泛的宣传与推广。</li>
-        <li>此外，注音教学及官话教学也大行其道，仍属民间性质。</li>
+        <li><span class="year">1900年</span>，王照出版《官话合声字母》，此为笔划式注音字母，以北京官话为标准。该方案得到部分官员认可和支持，一度在北京和直隶地区风行，仍属民间传播方式。</li>
       </ul>
     </div>
   </div>
@@ -209,12 +208,12 @@ lang: 简体中文
   <div class="tl-item left">
     <div class="tl-card">
       <span class="tl-era">第三阶段 · 1913–1928</span>
-      <div class="tl-period">注音字母运动时期</div>
+      <div class="tl-period">注音字母+白话文运动</div>
       <ul>
-        <li><span class="year">1913年</span>，中华民国教育部召开"读音统一会"，确定6500字的标准音，并制定现行的注音符号。</li>
-        <li><span class="year">1916年</span>，北洋政府正式确定"国定字母"，教学推广工作开始。</li>
-        <li><span class="year">1918年</span>，注音字母正式颁行天下，《国语字典》出版。</li>
-        <li><span class="year">1920年</span>，教育部改组汉字委员会，学校开始推行注音教学。</li>
+        <li><span class="year">1913年</span>，中华民国教育部第一次读音统一会召开，票决6500余字的读音，并确定注音字母方案。</li>
+        <li><span class="year">1916年</span>，国语研究会成立，主张"言文一致"和"国语统一"。</li>
+        <li><span class="year">1919年</span>，国语统一筹备会成立，注音字母正式公布，《国音字典》出版。</li>
+        <li><span class="year">1920年</span>，教育部通令改"国文"为"国语"，学校开始推行语体文教育。</li>
       </ul>
     </div>
   </div>
@@ -222,24 +221,24 @@ lang: 简体中文
   <div class="tl-item right">
     <div class="tl-card">
       <span class="tl-era">第四阶段 · 1928–1949</span>
-      <div class="tl-period">国语罗马字运动阶段</div>
+      <div class="tl-period">国语罗马字+国语运动之推广</div>
       <ul>
-        <li><span class="year">1928年</span>，"中国大学院"颁布《国语罗马字》，作为正式拼音工具自此开始。</li>
-        <li><span class="year">1931年</span>，苏联科学院东方研究所与中国文字改革研究会颁布书面标准。</li>
-        <li><span class="year">1932年</span>，中华民国教育部公告《国语罗马字》（拼音国语），确定罗马拼音符号的统一制度。</li>
-        <li><span class="year">1940年</span>，《国语辞典》（四声版）正式出版，成为日用国语与汉语标准的拼音依据。</li>
+        <li><span class="year">1928年</span>，"中国大辞典编纂处"正式成立，以制定统一的国语标准为工作目标。</li>
+        <li><span class="year">1928年</span>，中华民国大学院公布《国语罗马字拼音法式》，作为继注音符号后的国音字母第二式。</li>
+        <li><span class="year">1932年</span>，教育部签发《国音常用字汇》，作为修订后正式执行的国音标准。</li>
+        <li><span class="year">1948年</span>，《国语辞典》（四本版）正式出版，标志着国语运动中国语标准制定的完成。《国语辞典》成为汉语学习的标准，后在台湾经多次修订沿用至今。</li>
       </ul>
     </div>
   </div>
 
   <div class="tl-item left">
     <div class="tl-card">
-      <span class="tl-era">第五阶段 · 1949–1960 · 中华人民共和国</span>
-      <div class="tl-period">文字改革阶段</div>
+      <span class="tl-era">第五阶段 · 1949–1960 · 中国大陆</span>
+      <div class="tl-period">汉语拼音+简化字</div>
       <ul>
-        <li><span class="year">1956年</span>，中华人民共和国推出第一套拼音方案，吸引大批文字学者关注与协作。</li>
-        <li><span class="year">1958年</span>，《中华人民共和国汉语拼音方案》正式颁布，成为法定的汉语注音方案。</li>
-        <li><span class="year">1960年</span>，《现代汉语词典》出版，确立汉字规范，为拼音文字的推广奠定基础。</li>
+        <li><span class="year">1956年</span>，中华人民共和国政府公布《汉字简化方案》，成为中国大陆汉字标准，一直沿用至今。</li>
+        <li><span class="year">1958年</span>，中华人民共和国第一届全国人民代表大会第五次会议批准公布《汉语拼音方案》，在中国大陆，汉语拼音从此替代注音符号，成为汉字注音工具。</li>
+        <li><span class="year">1960年</span>，《现代汉语词典》（试印本）出版，成为中国大陆汉语学习的标准，后经多次修订再版，沿用至今。</li>
       </ul>
     </div>
   </div>
