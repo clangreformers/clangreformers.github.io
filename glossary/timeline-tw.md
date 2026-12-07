@@ -233,7 +233,7 @@ lang: 繁體中文
 
   <div class="tl-item left">
     <div class="tl-card">
-      <span class="tl-era">第五階段 · 1949–1960 · 中國大陸</span>
+      <span class="tl-era">後國語運動階段 · 1949–1960 · 中國大陸</span>
       <div class="tl-period">漢語拼音+簡化字</div>
       <ul>
         <li><span class="year">1956年</span>，中華人民共和國政府公布《漢字簡化方案》，成為中國大陸漢字標準，一直沿用至今。</li>

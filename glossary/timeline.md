@@ -254,7 +254,7 @@ lang: English
 
   <div class="tl-item left">
     <div class="tl-card">
-      <span class="tl-era">Era V · 1949–1960 · Mainland China</span>
+      <span class="tl-era">Post–National Language Movement Era · 1949–1960 · Mainland China</span>
       <div class="tl-period">Hanyu Pinyin + Simplified Characters</div>
       <ul>
         <li><span class="year">1956</span> — The government of the People's Republic of China published the <em>Chinese Character Simplification Scheme</em> (汉字简化方案), which became the character standard in mainland China and remains in use today.</li>

@@ -233,7 +233,7 @@ lang: 简体中文
 
   <div class="tl-item left">
     <div class="tl-card">
-      <span class="tl-era">第五阶段 · 1949–1960 · 中国大陆</span>
+      <span class="tl-era">后国语运动阶段 · 1949–1960 · 中国大陆</span>
       <div class="tl-period">汉语拼音+简化字</div>
       <ul>
         <li><span class="year">1956年</span>，中华人民共和国政府公布《汉字简化方案》，成为中国大陆汉字标准，一直沿用至今。</li>
