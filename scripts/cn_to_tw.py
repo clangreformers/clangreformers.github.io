@@ -47,6 +47,10 @@ PHRASE_FIXUPS = {
     "復主音": "複主音",
     "白話字併成書": "白話字並成書",  # 并 = 並 (and), not 併
     "羅馬化併入": "羅馬化並入",
+    "國語週刊": "國語周刊",  # journal title, written 《國語周刊》 on this site
+    "譭譽": "毀譽",
+    "嶽麓書社": "岳麓書社",  # publisher's name
+    "地方誌": "地方志",
 }
 
 _converter = opencc.OpenCC("s2tw")
